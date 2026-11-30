@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "My M77 - Rumah Tahfizh Kawan M77",
+  "short_name": "My M77",
+  "description": "Aplikasi Rumah Tahfizh Yayasan Kawan M77",
+  "lang": "id-ID",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#087b78",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
