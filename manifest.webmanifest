@@ -2,7 +2,7 @@
   "id": "/my-m77-pwa/",
   "name": "My M77",
   "short_name": "My M77",
-  "description": "My M77 - Rumah Tahfizh Yayasan Kawan M77",
+  "description": "Aplikasi monitoring hafalan santri Rumah Tahfizh Yayasan Kawan M77.",
   "lang": "id",
   "start_url": "/my-m77-pwa/?source=pwa",
   "scope": "/my-m77-pwa/",
